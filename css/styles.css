@@ -607,3 +607,4 @@ select.form-control {
 
 /* Longer stat value (e.g. "Early 1970s") stays on one line */
 .sg-num-sm { font-size: 1.7rem; white-space: nowrap; padding: 0.55rem 0; }
+.service-card[id] { scroll-margin-top: 110px; }
