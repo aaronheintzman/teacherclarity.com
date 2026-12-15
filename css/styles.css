@@ -614,8 +614,8 @@ select.form-control {
   .contact-info-panel, .contact-form-panel { padding-left: 1.25rem; padding-right: 1.25rem; }
 }
 
-/* Between tablet and desktop the full nav (with Insights) no longer fits beside the logo and button; use the menu button */
-@media (min-width: 769px) and (max-width: 860px) {
+/* With Insights and FAQ in the main nav, the full menu no longer fits beside the logo and button below about 1160px; use the menu button, and tighten spacing just above that */
+@media (min-width: 769px) and (max-width: 1160px) {
   .site-nav, .nav-actions .btn { display: none; }
   .hamburger { display: flex; }
 }
@@ -649,4 +649,9 @@ select.form-control {
 @media (max-width: 640px) {
   .power-card { flex-basis: 100%; padding: 1.5rem 1.25rem; }
   .not-initiative { padding: 3.5rem 0; }
+}
+
+@media (min-width: 1161px) {
+  .site-nav a { padding: 0.45rem 0.5rem; font-size: 0.84rem; }
+  .nav-actions .btn { padding: 0.7rem 1.1rem; }
 }
