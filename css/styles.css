@@ -550,7 +550,8 @@ select.form-control {
 }
 
 /* ── Leadership page ── */
-.lead-grid { display: grid; grid-template-columns: 320px 1fr; gap: 4rem; align-items: center; }
+.lead-grid { display: grid; grid-template-columns: 320px 1fr; gap: 4rem; align-items: start; }
+.lead-copy { padding-top: 6.5rem; }
 .lead-photo { margin: 0; }
 .lead-photo img {
   width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 20%;
@@ -570,6 +571,7 @@ select.form-control {
 .lead-org p { margin: 0; font-size: 0.95rem; color: var(--text); }
 @media (max-width: 900px) {
   .lead-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .lead-copy { padding-top: 0; }
   .lead-photo { max-width: 300px; }
 }
 
