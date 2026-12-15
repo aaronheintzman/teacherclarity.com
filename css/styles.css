@@ -640,9 +640,9 @@ select.form-control {
   padding: 5rem 0; text-align: center; border-top: 4px solid var(--orange);
 }
 .not-initiative .container { max-width: 880px; }
-.not-initiative h2 { color: var(--white); font-size: clamp(1.7rem, 4vw, 2.6rem); margin-bottom: 1.5rem; text-wrap: balance; }
+.not-initiative h2 { color: var(--white); font-size: clamp(1.75rem, 4vw, 2.6rem); margin-bottom: 1.5rem; text-wrap: balance; }
 .not-initiative .ni-lead { display: block; color: var(--green-light); margin-bottom: 0.35rem; }
-.not-initiative .ni-body { color: rgba(255,255,255,0.92); font-size: 1.1rem; line-height: 1.75; margin: 0 auto; }
+.not-initiative .ni-body { color: rgba(255,255,255,0.92); font-size: 1.2rem; line-height: 1.75; margin: 0 auto; }
 
 @media (max-width: 1024px) { .power-card { flex-basis: calc((100% - 1.5rem) / 2); } }
 @media (max-width: 640px) {
@@ -682,15 +682,19 @@ select.form-control {
 }
 .hero ~ #why-powerful { padding-bottom: 3.5rem; }
 .hero ~ #research.bg-gray { background: transparent; padding: 3.5rem 0; }
-.hero ~ #research h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); margin-bottom: 1.5rem; }
-.research-statement { font-size: 1.25rem; line-height: 1.75; color: var(--gray-700); }
+.hero ~ #research h2 { font-size: clamp(1.75rem, 4vw, 2.6rem); margin-bottom: 1.5rem; }
+.research-statement { font-size: 1.2rem; line-height: 1.75; color: var(--gray-700); }
 .research-link { font-size: 1.05rem; line-height: 1.75; color: var(--gray-700); margin-top: 1.5rem; margin-bottom: 0; }
 .hero ~ #in-the-classroom { padding: 3rem 0 6rem; }
 @media (max-width: 768px) {
   .hero + .not-initiative { padding: 2.5rem 0 3.5rem; }
   .hero ~ #why-powerful { padding-bottom: 2.5rem; }
   .hero ~ #research.bg-gray { padding: 2.5rem 0; }
-  .research-statement { font-size: 1.1rem; }
+  .research-statement, .not-initiative .ni-body { font-size: 1.1rem; }
   .research-link { font-size: 1rem; }
   .hero ~ #in-the-classroom { padding: 2rem 0 4rem; }
 }
+
+/* Home typography: balanced section headings; emphasis within the hero stat label */
+.hero ~ section h2 { text-wrap: balance; }
+.sg-label strong { color: var(--white); font-weight: 700; }
