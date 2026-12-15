@@ -38,6 +38,7 @@ document.querySelectorAll('.faq-btn').forEach(btn => {
     const isOpen = item.classList.contains('open');
     document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
     if (!isOpen) item.classList.add('open');
+    document.querySelectorAll('.faq-btn').forEach(b => b.setAttribute('aria-expanded', b.closest('.faq-item').classList.contains('open')));
   });
 });
 
