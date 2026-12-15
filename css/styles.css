@@ -668,3 +668,29 @@ select.form-control {
 .practice-list .why-feature span strong { font-weight: 700; color: var(--navy); }
 .cta-banner .cta-provider { font-size: 0.95rem; margin-bottom: 1.75rem; color: rgba(255,255,255,0.85); }
 .cta-banner .cta-provider a { color: var(--white); text-decoration: underline; }
+
+/* Home: one continuous navy opening, one white body, single gray band (Perspectives) */
+.hero {
+  background-image:
+    linear-gradient(to bottom, rgba(29,61,114,0) 68%, var(--navy) 100%),
+    linear-gradient(135deg, var(--navy) 0%, #1e4f9e 60%, var(--navy-light) 100%);
+}
+.hero + .not-initiative {
+  background: linear-gradient(to bottom, var(--navy) 0%, var(--navy-dark) 100%);
+  border-top: 0;
+  padding: 3.5rem 0 5rem;
+}
+.hero ~ #why-powerful { padding-bottom: 3.5rem; }
+.hero ~ #research.bg-gray { background: transparent; padding: 3.5rem 0; }
+.hero ~ #research h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); margin-bottom: 1.5rem; }
+.hero ~ #research p { font-size: 1.25rem !important; line-height: 1.75; color: var(--gray-700); }
+.hero ~ #research p:last-child { font-size: 1.05rem !important; margin-top: 1.5rem; }
+.hero ~ #in-the-classroom { padding: 3rem 0 6rem; }
+@media (max-width: 768px) {
+  .hero + .not-initiative { padding: 2.5rem 0 3.5rem; }
+  .hero ~ #why-powerful { padding-bottom: 2.5rem; }
+  .hero ~ #research.bg-gray { padding: 2.5rem 0; }
+  .hero ~ #research p { font-size: 1.1rem !important; }
+  .hero ~ #research p:last-child { font-size: 1rem !important; }
+  .hero ~ #in-the-classroom { padding: 2rem 0 4rem; }
+}
