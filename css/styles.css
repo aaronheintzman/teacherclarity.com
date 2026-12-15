@@ -661,3 +661,10 @@ select.form-control {
 #research .why-feature { align-items: flex-start; }
 #research .why-feature .dot { margin-top: 0.4rem; }
 #research .why-features { margin-bottom: 0; }
+
+/* Home: practice list and closing provider line */
+.practice-list { margin-bottom: 1.75rem; }
+.practice-list .why-feature span { font-size: 1rem; font-weight: 400; }
+.practice-list .why-feature span strong { font-weight: 700; color: var(--navy); }
+.cta-banner .cta-provider { font-size: 0.95rem; margin-bottom: 1.75rem; color: rgba(255,255,255,0.85); }
+.cta-banner .cta-provider a { color: var(--white); text-decoration: underline; }
