@@ -2,11 +2,11 @@
 
 > Helping K-12 schools put John Hattie's Visible Learning® research into practice through instructional coaching, professional learning, and leadership support.
 
-Teacher Clarity is an educational consulting company serving K-12 schools and districts. We specialize in translating John Hattie's Visible Learning® research — with a proven 0.85 effect size, more than double the 0.4 threshold for one year of academic growth — into practical classroom strategies through instructional coaching, learning intentions, success criteria, and leadership development.
+Teacher Clarity is an educational consulting company serving K-12 schools and districts. We specialize in translating John Hattie's Visible Learning® research — where the current Visible Learning MetaX database reports a weighted mean effect size of approximately 0.85 for teacher clarity (an educational research finding, not a guaranteed outcome of our services) — into practical classroom strategies through instructional coaching, learning intentions, success criteria, and leadership development.
 
 ## What Is Teacher Clarity?
 
-Teacher Clarity is the practice of ensuring students know exactly what they are learning, why they are learning it, and how they will prove mastery. It is one of the highest-impact educational strategies in John Hattie's Visible Learning® meta-analysis, carrying a 0.85 effect size across thousands of studies. Teacher Clarity encompasses:
+Teacher Clarity is the practice of ensuring students know exactly what they are learning, why they are learning it, and how they will prove mastery. It is one of the highest-impact educational strategies in John Hattie's Visible Learning® meta-analysis, with a weighted mean effect size of approximately 0.85 in the current Visible Learning MetaX database (https://www.visiblelearningmetax.com/influences/view/teacher_clarity). Teacher Clarity encompasses:
 - Clear, student-facing learning intentions
 - Measurable success criteria ("I can" statements)
 - Aligned instructional feedback loops
@@ -39,7 +39,7 @@ Teacher Clarity is the practice of ensuring students know exactly what they are 
 - [Leadership](https://teacherclarity.com/leadership.html): The leadership behind Teacher Clarity. Teacher Clarity is part of Clarity in School, led by Managing Partner Aaron Heintzman; the full profile is at https://clarityinschool.com/the-people.html.
 - [Services](https://teacherclarity.com/services.html): Full description of instructional coaching and professional learning services.
 - [Resources](https://teacherclarity.com/resources.html): Free guides, articles, and video resources for educators.
-- [Contact](https://teacherclarity.com/contact.html): Book a free discovery call.
+- [Contact](https://teacherclarity.com/contact.html): Schedule an introductory conversation.
 
 ## Contact & Coverage
 
