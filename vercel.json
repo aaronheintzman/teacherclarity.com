@@ -2,6 +2,28 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path([^./]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.teacherclarity.com"
+        }
+      ],
+      "destination": "https://teacherclarity.com/:path.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.teacherclarity.com"
+        }
+      ],
+      "destination": "https://teacherclarity.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -11,12 +33,17 @@
       ],
       "destination": "https://teacherclarity.com/:path*",
       "permanent": true
-    }
-  ],
-  "rewrites": [
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
     {
       "source": "/:path([^./]+)",
-      "destination": "/:path.html"
+      "destination": "/:path.html",
+      "permanent": true
     }
-  ]
+  ],
+  "rewrites": []
 }

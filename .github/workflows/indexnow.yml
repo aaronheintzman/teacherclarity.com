@@ -1,0 +1,33 @@
+name: IndexNow notification
+# Runs after Vercel reports a successful PRODUCTION deployment, so search engines are told
+# about changes only once they are live. A failed run turns red and GitHub emails the owner.
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in sitemap.xml (initial seeding)"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  deployments: read
+jobs:
+  notify:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.deployment.sha || github.sha }}
+      - name: Submit changed canonical URLs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_SHA: ${{ github.event.deployment.sha || github.sha }}
+        run: |
+          if [ "${{ inputs.all }}" = "true" ]; then
+            python3 scripts/indexnow.py --all
+          else
+            python3 scripts/indexnow.py --previous-deployment --after "$GITHUB_SHA"
+          fi
