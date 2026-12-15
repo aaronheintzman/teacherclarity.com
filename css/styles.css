@@ -613,3 +613,9 @@ select.form-control {
   .process-grid { grid-template-columns: 1fr; }
   .contact-info-panel, .contact-form-panel { padding-left: 1.25rem; padding-right: 1.25rem; }
 }
+
+/* Between tablet and desktop the full nav (with Insights) no longer fits beside the logo and button; use the menu button */
+@media (min-width: 769px) and (max-width: 860px) {
+  .site-nav, .nav-actions .btn { display: none; }
+  .hamburger { display: flex; }
+}
