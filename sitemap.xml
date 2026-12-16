@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://teacherclarity.com/insights.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -62,6 +62,12 @@
   </url>
   <url>
     <loc>https://teacherclarity.com/insights-learning-intentions-vs-activities.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://teacherclarity.com/insights-success-criteria.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
