@@ -136,3 +136,10 @@ newsletterForms.forEach(form => {
     }, 3000);
   });
 });
+
+/* Footer copyright year: shows the current calendar year automatically */
+(function () {
+  var year = new Date().getFullYear();
+  var els = document.querySelectorAll('[data-current-year]');
+  for (var i = 0; i < els.length; i++) { els[i].textContent = year; }
+})();
