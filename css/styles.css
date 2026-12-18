@@ -699,81 +699,103 @@ select.form-control {
 .hero ~ section h2 { text-wrap: balance; }
 .sg-label strong { color: var(--white); font-weight: 700; }
 /* ── About page (scoped) ── */
-.about-page .ab-hero { padding-bottom: 3.5rem; }
-.about-page .ab-hero .ab-lead { max-width: 740px; font-size: 1.15rem; line-height: 1.7; }
-.about-page .ab-section { padding: 4.5rem 0; }
-.about-page .ab-section-tight { padding-top: 1rem; }
-.about-page .ab-prose { max-width: 960px; margin-left: auto; margin-right: auto; }
-.about-page .ab-prose > p, .about-page .ab-prose > ul { max-width: 760px; }
-.about-page .ab-prose h2 { font-size: clamp(1.75rem, 4vw, 2.6rem); margin-bottom: 1.25rem; text-wrap: balance; }
-.about-page .ab-prose h3 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
-.about-page .ab-prose p { font-size: 1.05rem; line-height: 1.75; color: var(--gray-700); margin-bottom: 1.1rem; }
-.about-page .ab-prose a, .about-page .ab-source a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
-.about-page .ab-prose a:hover, .about-page .ab-source a:hover { color: var(--green-dark); }
-.about-page .ab-questions { list-style: none; display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0.25rem 0 1.5rem; padding: 0; }
-.about-page .ab-questions li { background: #e8f5e9; color: var(--navy); font-weight: 700; padding: 0.55rem 1.1rem; border-radius: 999px; font-size: 1rem; }
-.about-page .ab-audiences { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 3.5rem; margin: 2rem auto 0; max-width: 960px; }
-.about-page .ab-audience { border-top: 3px solid var(--green); padding-top: 1rem; }
-.about-page .ab-audience h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
-.about-page .ab-audience p { font-size: 1.02rem; line-height: 1.7; color: var(--gray-700); margin: 0; }
-.about-page .ab-timeline { list-style: none; margin: 2.5rem auto 0; padding: 0; max-width: 960px; }
-.about-page .ab-timeline li { display: grid; grid-template-columns: 90px 1fr; gap: 1.5rem; padding: 1.75rem 0; border-top: 1px solid var(--gray-200); }
-.about-page .ab-timeline li:last-child { border-bottom: 1px solid var(--gray-200); }
-.about-page .ab-year { font-size: 1.6rem; font-weight: 800; color: var(--green-dark); line-height: 1.2; }
-.about-page .ab-timeline h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
-.about-page .ab-timeline p { font-size: 1rem; line-height: 1.7; color: var(--gray-700); margin-bottom: 0.75rem; }
-.about-page .ab-timeline .ab-source, .about-page .ab-table-wrap .ab-source { font-size: 0.88rem; color: var(--gray-500); line-height: 1.55; }
-.about-page .ab-research { background: var(--gray-50); }
-.about-page .ab-table-wrap { max-width: 960px; margin: 1.75rem auto 2rem; overflow-x: auto; }
-.about-page .ab-table { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--gray-200); font-size: 0.98rem; }
-.about-page .ab-table caption { text-align: left; font-weight: 700; color: var(--navy); padding: 0 0 0.6rem; font-size: 0.98rem; }
-.about-page .ab-table th, .about-page .ab-table td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--gray-200); color: var(--gray-700); }
-.about-page .ab-table th { background: #e8eef7; color: var(--navy); font-weight: 700; }
-.about-page .ab-table th:not(:first-child), .about-page .ab-table td:not(:first-child) { text-align: right; white-space: nowrap; }
-.about-page .ab-table-wrap .ab-source { margin: 0.75rem 0 0; }
-.about-page .ab-subjects { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem 2rem; margin: 0.5rem 0 1.5rem; padding: 0; }
-.about-page .ab-subjects li { position: relative; padding-left: 1.4rem; font-size: 1.05rem; color: var(--navy); font-weight: 600; }
-.about-page .ab-subjects li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
-.about-page .mission-grid { margin: 2rem auto 0; gap: 2rem; max-width: 960px; }
-.about-page .mission-card { padding: 2.75rem 2.5rem; }
-.about-page .mission-card h3 { font-size: 1.5rem; margin-bottom: 0.25rem; }
-.about-page .mission-card .mc-kicker { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-bottom: 1.25rem; }
-.about-page .mission-card p { font-size: 1.2rem; line-height: 1.65; color: var(--white); margin: 0; }
-.about-page .mission-card .mc-icon { color: var(--white); }
-.about-page .mission-card.green-card { background: var(--green-dark); }
-.about-page .green-card .mc-kicker { color: var(--white); }
+:is(.about-page, .services-page) .ab-hero { padding-bottom: 3.5rem; }
+:is(.about-page, .services-page) .ab-hero .ab-lead { max-width: 740px; font-size: 1.15rem; line-height: 1.7; }
+:is(.about-page, .services-page) .ab-section { padding: 4.5rem 0; }
+:is(.about-page, .services-page) .ab-section-tight { padding-top: 1rem; }
+:is(.about-page, .services-page) .ab-prose { max-width: 960px; margin-left: auto; margin-right: auto; }
+:is(.about-page, .services-page) .ab-prose > p, :is(.about-page, .services-page) .ab-prose > ul { max-width: 760px; }
+:is(.about-page, .services-page) .ab-prose h2 { font-size: clamp(1.75rem, 4vw, 2.6rem); margin-bottom: 1.25rem; text-wrap: balance; }
+:is(.about-page, .services-page) .ab-prose h3 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
+:is(.about-page, .services-page) .ab-prose p { font-size: 1.05rem; line-height: 1.75; color: var(--gray-700); margin-bottom: 1.1rem; }
+:is(.about-page, .services-page) .ab-prose a, :is(.about-page, .services-page) .ab-source a { color: var(--navy); text-decoration: underline; text-underline-offset: 2px; }
+:is(.about-page, .services-page) .ab-prose a:hover, :is(.about-page, .services-page) .ab-source a:hover { color: var(--green-dark); }
+:is(.about-page, .services-page) .ab-questions { list-style: none; display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0.25rem 0 1.5rem; padding: 0; }
+:is(.about-page, .services-page) .ab-questions li { background: #e8f5e9; color: var(--navy); font-weight: 700; padding: 0.55rem 1.1rem; border-radius: 999px; font-size: 1rem; }
+:is(.about-page, .services-page) .ab-audiences { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 3.5rem; margin: 2rem auto 0; max-width: 960px; }
+:is(.about-page, .services-page) .ab-audience { border-top: 3px solid var(--green); padding-top: 1rem; }
+:is(.about-page, .services-page) .ab-audience h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+:is(.about-page, .services-page) .ab-audience p { font-size: 1.02rem; line-height: 1.7; color: var(--gray-700); margin: 0; }
+:is(.about-page, .services-page) .ab-timeline { list-style: none; margin: 2.5rem auto 0; padding: 0; max-width: 960px; }
+:is(.about-page, .services-page) .ab-timeline li { display: grid; grid-template-columns: 90px 1fr; gap: 1.5rem; padding: 1.75rem 0; border-top: 1px solid var(--gray-200); }
+:is(.about-page, .services-page) .ab-timeline li:last-child { border-bottom: 1px solid var(--gray-200); }
+:is(.about-page, .services-page) .ab-year { font-size: 1.6rem; font-weight: 800; color: var(--green-dark); line-height: 1.2; }
+:is(.about-page, .services-page) .ab-timeline h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+:is(.about-page, .services-page) .ab-timeline p { font-size: 1rem; line-height: 1.7; color: var(--gray-700); margin-bottom: 0.75rem; }
+:is(.about-page, .services-page) .ab-timeline .ab-source, :is(.about-page, .services-page) .ab-table-wrap .ab-source { font-size: 0.88rem; color: var(--gray-500); line-height: 1.55; }
+:is(.about-page, .services-page) .ab-research { background: var(--gray-50); }
+:is(.about-page, .services-page) .ab-table-wrap { max-width: 960px; margin: 1.75rem auto 2rem; overflow-x: auto; }
+:is(.about-page, .services-page) .ab-table { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--gray-200); font-size: 0.98rem; }
+:is(.about-page, .services-page) .ab-table caption { text-align: left; font-weight: 700; color: var(--navy); padding: 0 0 0.6rem; font-size: 0.98rem; }
+:is(.about-page, .services-page) .ab-table th, :is(.about-page, .services-page) .ab-table td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--gray-200); color: var(--gray-700); }
+:is(.about-page, .services-page) .ab-table th { background: #e8eef7; color: var(--navy); font-weight: 700; }
+:is(.about-page, .services-page) .ab-table th:not(:first-child), :is(.about-page, .services-page) .ab-table td:not(:first-child) { text-align: right; white-space: nowrap; }
+:is(.about-page, .services-page) .ab-table-wrap .ab-source { margin: 0.75rem 0 0; }
+:is(.about-page, .services-page) .ab-subjects { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem 2rem; margin: 0.5rem 0 1.5rem; padding: 0; }
+:is(.about-page, .services-page) .ab-subjects li { position: relative; padding-left: 1.4rem; font-size: 1.05rem; color: var(--navy); font-weight: 600; }
+:is(.about-page, .services-page) .ab-subjects li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+:is(.about-page, .services-page) .mission-grid { margin: 2rem auto 0; gap: 2rem; max-width: 960px; }
+:is(.about-page, .services-page) .mission-card { padding: 2.75rem 2.5rem; }
+:is(.about-page, .services-page) .mission-card h3 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+:is(.about-page, .services-page) .mission-card .mc-kicker { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-bottom: 1.25rem; }
+:is(.about-page, .services-page) .mission-card p { font-size: 1.2rem; line-height: 1.65; color: var(--white); margin: 0; }
+:is(.about-page, .services-page) .mission-card .mc-icon { color: var(--white); }
+:is(.about-page, .services-page) .mission-card.green-card { background: var(--green-dark); }
+:is(.about-page, .services-page) .green-card .mc-kicker { color: var(--white); }
 /* keep the research heading clear of the sticky header */
-.about-page #research { scroll-margin-top: 70px; }
-.about-page .ab-prose .ab-statement { font-size: 1.25rem; line-height: 1.65; color: var(--navy); font-weight: 600; border-left: 4px solid var(--green); padding-left: 1.25rem; margin: 0 0 1.5rem; }
-.about-page .ab-prose p.ab-refrain { font-size: 1.15rem; line-height: 1.7; color: var(--navy); font-weight: 600; border-left: 4px solid var(--green); padding-left: 1.25rem; margin: 1.5rem 0 0.5rem; }
-.about-page .ab-audiences + .ab-prose { margin-top: 2.5rem; }
-.about-page .ab-parts { margin: 0.25rem 0 1.5rem; padding-left: 1.4rem; max-width: 760px; }
-.about-page .ab-parts li { font-size: 1.05rem; line-height: 1.7; color: var(--gray-700); margin-bottom: 0.6rem; padding-left: 0.3rem; }
-.about-page .ab-parts li::marker { color: var(--green-dark); font-weight: 800; }
-.about-page .ab-parts strong { color: var(--navy); }
-.about-page .ab-table-text th, .about-page .ab-table-text td { text-align: left; }
-.about-page .ab-table-text th:not(:first-child), .about-page .ab-table-text td:not(:first-child) { text-align: left; white-space: normal; }
-.about-page .ab-table-text td { vertical-align: top; line-height: 1.55; }
-.about-page .ab-table-text td:first-child { font-weight: 600; color: var(--navy); }
-.about-page .ab-criteria { list-style: disc; margin: 0 0 0 1.1rem; padding: 0; }
-.about-page .ab-criteria li { margin-bottom: 0.35rem; }
-.about-page .ab-criteria li:last-child { margin-bottom: 0; }
+:is(.about-page, .services-page) #research { scroll-margin-top: 70px; }
+:is(.about-page, .services-page) .ab-prose .ab-statement { font-size: 1.25rem; line-height: 1.65; color: var(--navy); font-weight: 600; border-left: 4px solid var(--green); padding-left: 1.25rem; margin: 0 0 1.5rem; }
+:is(.about-page, .services-page) .ab-prose p.ab-refrain { font-size: 1.15rem; line-height: 1.7; color: var(--navy); font-weight: 600; border-left: 4px solid var(--green); padding-left: 1.25rem; margin: 1.5rem 0 0.5rem; }
+:is(.about-page, .services-page) .ab-audiences + .ab-prose { margin-top: 2.5rem; }
+:is(.about-page, .services-page) .ab-parts { margin: 0.25rem 0 1.5rem; padding-left: 1.4rem; max-width: 760px; }
+:is(.about-page, .services-page) .ab-parts li { font-size: 1.05rem; line-height: 1.7; color: var(--gray-700); margin-bottom: 0.6rem; padding-left: 0.3rem; }
+:is(.about-page, .services-page) .ab-parts li::marker { color: var(--green-dark); font-weight: 800; }
+:is(.about-page, .services-page) .ab-parts strong { color: var(--navy); }
+:is(.about-page, .services-page) .ab-table-text th, :is(.about-page, .services-page) .ab-table-text td { text-align: left; }
+:is(.about-page, .services-page) .ab-table-text th:not(:first-child), :is(.about-page, .services-page) .ab-table-text td:not(:first-child) { text-align: left; white-space: normal; }
+:is(.about-page, .services-page) .ab-table-text td { vertical-align: top; line-height: 1.55; }
+:is(.about-page, .services-page) .ab-table-text td:first-child { font-weight: 600; color: var(--navy); }
+:is(.about-page, .services-page) .ab-criteria { list-style: disc; margin: 0 0 0 1.1rem; padding: 0; }
+:is(.about-page, .services-page) .ab-criteria li { margin-bottom: 0.35rem; }
+:is(.about-page, .services-page) .ab-criteria li:last-child { margin-bottom: 0; }
 @media (max-width: 768px) {
-  .about-page .ab-hero { padding-bottom: 2.5rem; }
-  .about-page .ab-hero .ab-lead { font-size: 1.05rem; }
-  .about-page .ab-section { padding: 3rem 0; }
-  .about-page .ab-section-tight { padding-top: 0.5rem; }
-  .about-page .ab-audiences { grid-template-columns: 1fr; gap: 2rem; }
-  .about-page .ab-timeline li { grid-template-columns: 1fr; gap: 0.35rem; padding: 1.5rem 0; }
-  .about-page .ab-subjects { grid-template-columns: 1fr; }
-  .about-page .mission-card { padding: 2rem 1.5rem; }
-  .about-page .mission-card p { font-size: 1.1rem; }
-  .about-page .ab-prose .ab-statement { font-size: 1.12rem; }
-  .about-page .ab-table { font-size: 0.9rem; }
-  .about-page .ab-table th, .about-page .ab-table td { padding: 0.65rem 0.6rem; }
-  .about-page .ab-table-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .about-page .ab-table-stack, .about-page .ab-table-stack tbody, .about-page .ab-table-stack tr, .about-page .ab-table-stack td { display: block; width: 100%; }
-  .about-page .ab-table-stack td { border-bottom: 1px solid var(--gray-200); padding: 0.75rem 0.9rem; }
-  .about-page .ab-table-stack td:first-child { font-weight: 400; color: var(--gray-700); }
-  .about-page .ab-table-stack td::before { content: attr(data-label); display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy); margin-bottom: 0.3rem; }
+  :is(.about-page, .services-page) .ab-hero { padding-bottom: 2.5rem; }
+  :is(.about-page, .services-page) .ab-hero .ab-lead { font-size: 1.05rem; }
+  :is(.about-page, .services-page) .ab-section { padding: 3rem 0; }
+  :is(.about-page, .services-page) .ab-section-tight { padding-top: 0.5rem; }
+  :is(.about-page, .services-page) .ab-audiences { grid-template-columns: 1fr; gap: 2rem; }
+  :is(.about-page, .services-page) .ab-timeline li { grid-template-columns: 1fr; gap: 0.35rem; padding: 1.5rem 0; }
+  :is(.about-page, .services-page) .ab-subjects { grid-template-columns: 1fr; }
+  :is(.about-page, .services-page) .mission-card { padding: 2rem 1.5rem; }
+  :is(.about-page, .services-page) .mission-card p { font-size: 1.1rem; }
+  :is(.about-page, .services-page) .ab-prose .ab-statement { font-size: 1.12rem; }
+  :is(.about-page, .services-page) .ab-table { font-size: 0.9rem; }
+  :is(.about-page, .services-page) .ab-table th, :is(.about-page, .services-page) .ab-table td { padding: 0.65rem 0.6rem; }
+  :is(.about-page, .services-page) .ab-table-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  :is(.about-page, .services-page) .ab-table-stack, :is(.about-page, .services-page) .ab-table-stack tbody, :is(.about-page, .services-page) .ab-table-stack tr, :is(.about-page, .services-page) .ab-table-stack td { display: block; width: 100%; }
+  :is(.about-page, .services-page) .ab-table-stack td { border-bottom: 1px solid var(--gray-200); padding: 0.75rem 0.9rem; }
+  :is(.about-page, .services-page) .ab-table-stack td:first-child { font-weight: 400; color: var(--gray-700); }
+  :is(.about-page, .services-page) .ab-table-stack td::before { content: attr(data-label); display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy); margin-bottom: 0.3rem; }
 }
+
+/* ── Services page (scoped) ── */
+.services-page .ab-prose p.ab-refrain { margin-bottom: 1.25rem; }
+.services-page .sv-grid { max-width: 960px; margin: 2rem auto 1.5rem; }
+.services-page .service-card { padding: 2rem; }
+.services-page .service-card[id] { scroll-margin-top: 140px; }
+.services-page .service-card h3 { font-size: 1.35rem; margin-bottom: 0.25rem; }
+.services-page .service-card .sv-sub { font-size: 0.95rem; font-weight: 600; color: var(--green-dark); margin-bottom: 1.25rem; }
+.services-page .sv-detail dt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); margin-bottom: 0.25rem; }
+.services-page .sv-detail dd { font-size: 0.98rem; line-height: 1.65; color: var(--gray-700); margin: 0 0 1rem; }
+.services-page .sv-detail dd:last-child { margin-bottom: 0; }
+.services-page .sv-detail ul { list-style: disc; padding-left: 1.15rem; }
+.services-page .sv-detail li { margin-bottom: 0.35rem; }
+.services-page .service-card .sv-detail p { font-size: 0.98rem; line-height: 1.65; margin: 0.5rem 0 0; color: var(--gray-700); }
+.services-page .service-card .sv-detail dd > p:first-child { margin: 0 0 0.35rem; }
+.services-page .ab-prose .sv-note { font-size: 0.95rem; color: var(--gray-500); margin: 0; }
+.services-page .sv-after { margin-top: 2rem; }
+.services-page .process-grid { max-width: 960px; margin: 1.5rem auto 0; }
+.services-page .process-step p { font-size: 0.95rem; }
+.services-page #foundation, .services-page #areas, .services-page #how-we-work { scroll-margin-top: 70px; }
+.services-page .cta-banner .sv-science { font-size: 0.95rem; margin: 1.75rem 0 0; }
+.services-page .cta-banner .sv-science a { color: var(--white); text-decoration: underline; }
