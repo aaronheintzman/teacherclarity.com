@@ -2,15 +2,16 @@
 
 > Helping K-12 schools put John Hattie's Visible Learning® research into practice through instructional coaching, professional learning, and leadership support.
 
-Teacher Clarity is an educational offering of Clarity in School LLC serving K-12 schools and districts. We specialize in translating John Hattie's Visible Learning® research — where the current Visible Learning MetaX database reports a weighted mean effect size of 0.85 for teacher clarity (an educational research finding, not a guaranteed outcome of our services) — into practical classroom strategies through instructional coaching, learning intentions, success criteria, and leadership development.
+Teacher Clarity is an educational offering of Clarity in School LLC serving K-12 schools and districts. We specialize in translating John Hattie's Visible Learning® research — where the current Visible Learning MetaX database reports a weighted mean effect size of 0.85 for teacher clarity (an educational research finding, not a guaranteed outcome of our services) — into classroom practice through professional learning, instructional coaching, and leadership development.
 
 ## What Is Teacher Clarity?
 
-Teacher Clarity is the practice of ensuring students know exactly what they are learning, why they are learning it, and how they will prove mastery. It is one of the highest-impact educational strategies in John Hattie's Visible Learning® meta-analysis, with a weighted mean effect size of 0.85 in the current Visible Learning MetaX database (https://www.visiblelearningmetax.com/influences/view/teacher_clarity). Teacher Clarity encompasses:
-- Clear, student-facing learning intentions
-- Measurable success criteria ("I can" statements)
-- Aligned instructional feedback loops
-- Shared language of learning across a campus
+Teacher clarity is an established educational framework for making learning visible to students. It connects five components that work together as one instructional framework, helping students answer three questions: What am I learning? Why does it matter? How will I know when I have got it? In the current Visible Learning MetaX database (https://www.visiblelearningmetax.com/influences/view/teacher_clarity), teacher clarity has a weighted mean effect size of 0.85. The five components:
+- **Learning intentions**: what students will learn
+- **Success criteria**: what quality looks like, in language students can use
+- **Instruction**: designed around the learning intentions and success criteria
+- **Assessment**: checking understanding against the same criteria
+- **Feedback**: where students are and what to do next
 
 ## Services
 
@@ -33,7 +34,7 @@ Engagements range from a single professional-learning day, with no commitment to
 
 ## Free Resources
 
-- [90-Day Implementation Checklist](https://teacherclarity.com/checklist.html): A step-by-step leader's roadmap for shifting a campus from task-completion to Visible Learning® over 90 days across three phases: Foundation, Implementation, and Sustainability.
+- [90-Day Implementation Checklist](https://teacherclarity.com/checklist.html): An example 90-day roadmap that school leaders can adapt, in three phases: Foundations & Alignment, Co-Constructing Success, and Ownership & Evidence.
 - [Writing Learning Intentions That Drive Impact](https://teacherclarity.com/learning-intentions-guide.html): A 3-step guide with before-and-after classroom examples for K-12 teachers and coaches writing student-facing learning intentions.
 
 ## Key Pages
@@ -42,7 +43,7 @@ Engagements range from a single professional-learning day, with no commitment to
 - [About](https://teacherclarity.com/about.html): What teacher clarity is, its instructional framework, its history and research, how it applies across classrooms, teams, schools, and districts, and its mission and relationship to Clarity in School LLC.
 - [Leadership](https://teacherclarity.com/leadership.html): The leadership behind Teacher Clarity. Teacher Clarity is part of Clarity in School, led by Managing Partner Aaron Heintzman; the full profile is at https://clarityinschool.com/the-people.html.
 - [Services](https://teacherclarity.com/services.html): The four connected areas of service, ways of working with schools and districts, and the role of Clarity in School LLC.
-- [Resources](https://teacherclarity.com/resources.html): Free guides, articles, and video resources for educators.
+- [Resources](https://teacherclarity.com/resources.html): A free learning intentions guide, an example 90-day checklist, and a video for educators.
 - [Contact](https://teacherclarity.com/contact.html): Schedule an introductory conversation.
 
 ## Contact & Coverage
