@@ -799,3 +799,12 @@ select.form-control {
 .services-page #foundation, .services-page #areas, .services-page #how-we-work { scroll-margin-top: 70px; }
 .services-page .cta-banner .sv-science { font-size: 0.95rem; margin: 1.75rem 0 0; }
 .services-page .cta-banner .sv-science a { color: var(--white); text-decoration: underline; }
+
+/* Photograph beside the "A Shared Foundation for Working Together" text (About page) */
+.about-page .ab-split { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 1rem 2.5rem; align-items: start; }
+.about-page .ab-photo { margin: 2rem 0 0; }
+.about-page .ab-photo img { width: 100%; height: auto; }
+@media (max-width: 768px) {
+  .about-page .ab-split { grid-template-columns: minmax(0, 1fr); }
+  .about-page .ab-photo { margin-top: 0.25rem; max-width: 400px; }
+}
