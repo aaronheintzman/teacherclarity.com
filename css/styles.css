@@ -808,3 +808,16 @@ select.form-control {
   .about-page .ab-split { grid-template-columns: minmax(0, 1fr); }
   .about-page .ab-photo { margin-top: 0.25rem; max-width: 400px; }
 }
+
+/* Photograph beside the "How We Work with Schools and Districts" heading and introduction (Services page) */
+.services-page .ab-split { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 1rem 2.75rem; align-items: center; }
+.services-page .ab-photo { margin: 0; }
+.services-page .ab-photo img { width: 100%; height: auto; }
+@media (max-width: 768px) {
+  .services-page .ab-split { grid-template-columns: minmax(0, 1fr); }
+  .services-page .ab-photo { max-width: 400px; }
+}
+
+/* Photograph at the top of the closing call-to-action (Home page) */
+.cta-banner .cta-photo { margin: 0 auto 1.75rem; max-width: 350px; }
+.cta-banner .cta-photo img { width: 100%; height: auto; }
